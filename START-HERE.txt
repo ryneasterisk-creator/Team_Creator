@@ -1,0 +1,1 @@
+Team Creator local recovery package (not Vercel). Install Node.js 22.12+ and Git for Windows. Run setup-windows.cmd to download official SDK, install, build and launch. Later run npm start. Sign in on official OpenAI page and select an available model. SDK not bundled; compatibility and live login untested. Hosted access: https://openai.com/form/sign-in-with-chatgpt-interest/

@@ -1,0 +1,11 @@
+node_modules/
+vendor/
+.env*
+*.log
+
+node_modules/
+vendor/
+.env
+.env.*
+dist/
+
