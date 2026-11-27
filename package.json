@@ -1,0 +1,29 @@
+{
+  "name": "task-brief-analyzer-chatgpt",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Local desktop Task Brief Analyzer using Sign in with ChatGPT for eligible plan usage.",
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "build:siwc": "npm run build --workspace=@siwc/local",
+    "check": "node --check main.cjs && node --check preload.cjs"
+  },
+  "dependencies": {
+    "@siwc/local": "0.1.0",
+    "pdfjs-dist": "3.11.174",
+    "mammoth": "1.9.0",
+    "jspdf": "3.0.3",
+    "tesseract.js": "5.1.1"
+  },
+  "devDependencies": {
+    "electron": "^42.11.4",
+    "typescript": "^5.8.3"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "workspaces": [
+    "vendor/sign-in-with-chatgpt-devkit/packages/local"
+  ]
+}
